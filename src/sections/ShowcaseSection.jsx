@@ -48,17 +48,22 @@ const AppShowcase = () => {
       <div className="w-full">
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
+
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+              <a
+                href="https://resume-builder-1-vrvy.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+              <img src="/images/resumebuilder.png" alt="Ryde App Interface" />
+              </a>
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                An AI-powered resume builder that helps users create, edit, and enhance resumes instantly with smart content suggestions.
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                “MERN-based web app with OpenAI integration and TailwindCSS for a sleek, fast, and user-friendly experience.
               </p>
             </div>
           </div>
@@ -66,19 +71,33 @@ const AppShowcase = () => {
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={libraryRef}>
               <div className="image-wrapper bg-[#FFEFDB]">
-                <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
+                <a
+                href="https://github.com/Tusshar172004/Real_Time_Code_Editor"
+                target="_blank"
+                rel="noopener noreferrer"
+                >
+                  <img
+                  src="/images/codeeditor.png"
+                  alt="Real-Time-Code-Editor"
                 />
+                </a>
+                
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>Real-time-Code-Editor</h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+                <a 
+                href="https://full-stack-chat-app-1-8cjc.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >
+                  <img src="/images/chatapp.png" alt="YC Directory App" />
+                </a>
+                
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>Full-Stack-Chat-WebAPP</h2>
             </div>
           </div>
         </div>
